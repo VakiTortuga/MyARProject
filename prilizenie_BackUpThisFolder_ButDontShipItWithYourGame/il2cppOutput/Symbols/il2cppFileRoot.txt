@@ -1,0 +1,1 @@
+C:\Users\user\UnityProjects\MyARProject\Library\Bee\artifacts\Android\il2cppOutput\cpp
